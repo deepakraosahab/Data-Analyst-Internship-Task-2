@@ -36,7 +36,7 @@ The dashboard includes the following visualizations:
 ### Deliverables
 - Power BI Dashboard (.pbix)
 - Dashboard Report (PDF)
-- Dashboard Screenshots
+  
 
 ### Conclusion
 This project demonstrates the use of Power BI for data cleaning, data visualization, KPI analysis, and business insights generation.
